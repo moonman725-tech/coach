@@ -1,0 +1,29 @@
+{
+  "expo": {
+    "name": "CoachComms",
+    "slug": "coach-comms",
+    "scheme": "coachcomms",
+    "plugins": [
+      "expo-router"
+    ],
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.yourcompany.coachcomms",
+      "infoPlist": {
+        "UIBackgroundModes": [
+          "audio"
+        ],
+        "NSMicrophoneUsageDescription": "We need the mic so you can talk to your team.",
+        "NSBluetoothAlwaysUsageDescription": "Used to route audio to your Bluetooth headset."
+      }
+    },
+    "android": {
+      "package": "com.yourcompany.coachcomms",
+      "permissions": [
+        "android.permission.RECORD_AUDIO",
+        "android.permission.BLUETOOTH",
+        "android.permission.BLUETOOTH_CONNECT"
+      ]
+    }
+  }
+}
